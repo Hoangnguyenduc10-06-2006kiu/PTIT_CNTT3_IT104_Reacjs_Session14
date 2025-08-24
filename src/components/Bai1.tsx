@@ -4,7 +4,7 @@ class Exercise01 extends Component {
   constructor(props) {
     super(props);
     this.state = {
-      userName: "Linh" 
+      userName: "duc" 
     };
   }
 
